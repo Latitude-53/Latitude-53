@@ -20,7 +20,7 @@ I develop offline-first applications, scientific data visualizations, and simula
 
 | Project | Description | Live Demo |
 | :--- | :--- | :--- |
-| **[🚗 ИЖ-2125 «Комби» Virtual Garage](https://github.com)** | 1000 Hz thermodynamic & mechanical simulator for the classic Soviet IZh-2125 "Kombi" and UZAM-412 engine. Features real-time 3D/2D cutaway (Three.js), procedural WebAudio acoustic synthesis, DIN 70020 chassis dyno, and 1973 magazine aesthetics. | [Launch Garage](https://latitude-53.github.io/izh-2125-kombi-garage/) |
+| **[🚗 ИЖ-2125 «Комби» Virtual Garage](https://github.com/Latitude-53/izh-2125-kombi-garage)** | 1000 Hz thermodynamic & mechanical simulator for the classic Soviet IZh-2125 "Kombi" and UZAM-412 engine. Features real-time 3D/2D cutaway (Three.js), procedural WebAudio acoustic synthesis, DIN 70020 chassis dyno, and 1973 magazine aesthetics. | [Launch Garage](https://latitude-53.github.io/izh-2125-kombi-garage/) |
 
 ---
 
