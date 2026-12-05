@@ -2,7 +2,15 @@
 
 ### 🍷 Building Open-Source Sensory Psychophysics & Viticultural Systems
 
-I develop offline-first applications, scientific data visualizations, and simulation tools primarily at the intersection of enology, genetics, and software engineering — with an occasional detour into classic automotive physics.
+I develop offline-first applications, scientific data visualizations, and simulation tools primarily at the intersection of enology, genetics, and software engineering — with occasional detours into classic automotive physics and digital museum reconstruction.
+
+---
+
+### 🏛️ Digital Museum
+
+| Project | Description | Live Demo |
+| :--- | :--- | :--- |
+| **[🌷 Boerenschroom](https://github.com/Latitude-53/boerenschroom)** | Museum-grade digital reconstruction of a Dutch satirical tax board game (c. 1840). The whole museum in one self-contained HTML file: 25 rights-cleared archival photographs embedded, ru / nl / en, hot-seat multiplayer & AI bots, Monte Carlo lab, timeline of 23 historical editions. Rebuilt byte-identically from source by CI. | [Play in browser](https://latitude-53.github.io/boerenschroom/) · [Download v1.4.4](https://github.com/Latitude-53/boerenschroom/releases/latest) |
 
 ---
 
