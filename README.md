@@ -6,14 +6,6 @@ I develop offline-first applications, scientific data visualizations, and simula
 
 ---
 
-### 🏛️ Digital Museum
-
-| Project | Description | Live Demo |
-| :--- | :--- | :--- |
-| **[🌷 Boerenschroom](https://github.com/Latitude-53/boerenschroom)** | Museum-grade digital reconstruction of a Dutch satirical tax board game (c. 1840). The whole museum in one self-contained HTML file: 25 rights-cleared archival photographs embedded, ru / nl / en, hot-seat multiplayer & AI bots, Monte Carlo lab, timeline of 23 historical editions. Rebuilt byte-identically from source by CI. | [Play in browser](https://latitude-53.github.io/boerenschroom/) · [Download v1.4.4](https://github.com/Latitude-53/boerenschroom/releases/latest) |
-
----
-
 ### 🍇 The Enological Suite
 
 | Project | Description | Live Demo |
@@ -29,6 +21,14 @@ I develop offline-first applications, scientific data visualizations, and simula
 | Project | Description | Live Demo |
 | :--- | :--- | :--- |
 | **[🚗 ИЖ-2125 «Комби» Virtual Garage](https://github.com/Latitude-53/izh-2125-kombi-garage)** | 1000 Hz thermodynamic & mechanical simulator for the classic Soviet IZh-2125 "Kombi" and UZAM-412 engine. Features real-time 3D/2D cutaway (Three.js), procedural WebAudio acoustic synthesis, DIN 70020 chassis dyno, and 1973 magazine aesthetics. | [Launch Garage](https://latitude-53.github.io/izh-2125-kombi-garage/) |
+
+---
+
+### 🏛️ Digital Museum
+
+| Project | Description | Live Demo |
+| :--- | :--- | :--- |
+| **[🌷 Boerenschroom](https://github.com/Latitude-53/boerenschroom)** | Museum-grade digital reconstruction of a Dutch satirical tax board game (c. 1840). The whole museum in one self-contained HTML file: 25 rights-cleared archival photographs embedded, ru / nl / en, hot-seat multiplayer & AI bots, Monte Carlo lab, timeline of 23 historical editions. Rebuilt byte-identically from source by CI. | [Play in browser](https://latitude-53.github.io/boerenschroom/) · [Download v1.4.4](https://github.com/Latitude-53/boerenschroom/releases/latest) |
 
 ---
 
