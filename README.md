@@ -8,28 +8,32 @@ I develop offline-first applications, scientific data visualizations, and simula
 
 ### 🍇 The Enological Suite
 
-| Project | Description | Live Demo |
-| :--- | :--- | :--- |
-| **[🍷 Sommelier SAT Companion](https://github.com/Latitude-53/sommelier-sat-companion)** | Professional offline-first WSET® Level 3 tasting OS. Models Weber–Fechner aroma power ($P_F$), Shannon entropy complexity, salivary acidity waveforms, and parametric aging kinetics. | [Launch Web App](https://latitude-53.github.io/sommelier-sat-companion/) |
-| **[🧬 Grape Pedigree Atlas](https://github.com/Latitude-53/grape-pedigree-map)** | Scientific ancestry network & chronological DAG for grapevine (*Vitis spp.*). Features SSR DNA profiles, VIVC citations, Jaccard genetic distance, and family-aware canvas layout. | [Explore Atlas](https://latitude-53.github.io/grape-pedigree-map/) |
-| **[🎮 Sommelier App](https://github.com/Latitude-53/sommelier-app)** | Full-spectrum beverage sensory training game & regional GIS atlas. | [Play / Taste](https://latitude-53.github.io/sommelier-app/) |
+* **[🍷 Sommelier SAT Companion](https://github.com/Latitude-53/sommelier-sat-companion)** — [Launch Web App](https://latitude-53.github.io/sommelier-sat-companion/)
+  Offline-first WSET® Level 3 tasting OS modeling Weber–Fechner aroma power ($P_F$), Shannon entropy complexity, salivary acidity waveforms, and parametric aging kinetics.
+
+* **[🧬 Grape Pedigree Atlas](https://github.com/Latitude-53/grape-pedigree-map)** — [Explore Atlas](https://latitude-53.github.io/grape-pedigree-map/)
+  Scientific ancestry network & chronological DAG for *Vitis spp.* with SSR DNA profiles, VIVC citations, Jaccard genetic distance, and family-aware canvas layout.
+
+* **[🎮 Sommelier App](https://github.com/Latitude-53/sommelier-app)** — [Play / Taste](https://latitude-53.github.io/sommelier-app/)
+  Full-spectrum beverage sensory training game & regional GIS atlas.
 
 ---
 
 ### 🔧 Side Projects & Physics Sandbox
 
-| Project | Description | Live Demo |
-| :--- | :--- | :--- |
-| **[🚗 ИЖ-2125 «Комби» Virtual Garage](https://github.com/Latitude-53/izh-2125-kombi-garage)** | 1000 Hz thermodynamic & mechanical simulator for the classic Soviet IZh-2125 "Kombi" and UZAM-412 engine. Features real-time 3D/2D cutaway (Three.js), procedural WebAudio acoustic synthesis, DIN 70020 chassis dyno, and 1973 magazine aesthetics. | [Launch Garage](https://latitude-53.github.io/izh-2125-kombi-garage/) |
+* **[🚗 ИЖ-2125 «Комби» Virtual Garage](https://github.com/Latitude-53/izh-2125-kombi-garage)** — [Launch Garage](https://latitude-53.github.io/izh-2125-kombi-garage/)
+  1000 Hz thermodynamic & mechanical simulator for the IZh-2125 "Kombi" and UZAM-412 engine with real-time 3D/2D cutaway (Three.js), procedural WebAudio synthesis, DIN 70020 dyno, and 1973 magazine aesthetics.
 
 ---
 
 ### 🏛️ Digital Museum
 
-| Project | Description | Live Demo |
-| :--- | :--- | :--- |
-| **[🌷 Boerenschroom](https://github.com/Latitude-53/boerenschroom)** | Museum-grade digital reconstruction of a Dutch satirical tax board game (c. 1840). The whole museum in one self-contained HTML file: 25 rights-cleared archival photographs embedded, ru / nl / en, hot-seat multiplayer & AI bots, Monte Carlo lab, timeline of 23 historical editions. Rebuilt byte-identically from source by CI. | [Play in browser](https://latitude-53.github.io/boerenschroom/) · [Download v1.4.4](https://github.com/Latitude-53/boerenschroom/releases/latest) |
+* **[Boerenschroom](https://github.com/Latitude-53/boerenschroom)** — [Play in browser](https://latitude-53.github.io/boerenschroom/) · [Download v1.4.4](https://github.com/Latitude-53/boerenschroom/releases/latest)
+  Digital museum reconstruction of a Dutch satirical tax game (1874–1985) in a single self-contained HTML file: 25 embedded archival photos, `RU / NL / EN`, AI bots & hot-seat, 23-edition timeline, and a reproducible Monte Carlo lab.
+
+* **[De Boerenkrijg (1900)](https://github.com/Latitude-53/De-Boerenkrijg)** — [Play in browser](https://latitude-53.github.io/De-Boerenkrijg/)
+  Analytical `1:1` reconstruction of the 1900 Dutch Boer War `{8/3}` octagram strategy game (`RU / EN / NL`): 48-node graph engine, 3-ply Alpha-Beta Minimax bots, Rijksmuseum CC0 lithograph & *Verklaring* transcription, and a Web Worker Monte Carlo lab with Wilson CIs and paired rule-fork tests.
 
 ---
 
-*Feel free to star ⭐ the repositories or reach out if you're passionate about sensory science, WineTech, or physics modeling!*
+*Feel free to star ⭐ the repositories or reach out if you're passionate about sensory science, WineTech, or computational modeling!*
